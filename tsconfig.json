@@ -7,25 +7,23 @@
     "noEmit": true,
     "jsx": "react-jsx",
     "moduleResolution": "bundler",
-    "ignoreDeprecations": "6.0",
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "isolatedModules": true,
     "resolveJsonModule": true,
     "types": ["vitest/globals"],
-    "target": "es5",
+    "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
     "skipLibCheck": true,
     "incremental": true,
     "module": "esnext",
-    "baseUrl": ".",
     "paths": {
-      "@/components/*": ["components/*"],
-      "@/layouts/*": ["components/layouts/*"],
-      "@/ui/*": ["components/UI/*"],
-      "@/lib/*": ["lib/*"],
-      "@/types/*": ["types/*"],
-      "@/test/*": ["test/*"]
+      "@/components/*": ["./components/*"],
+      "@/layouts/*": ["./components/layouts/*"],
+      "@/ui/*": ["./components/UI/*"],
+      "@/lib/*": ["./lib/*"],
+      "@/types/*": ["./types/*"],
+      "@/test/*": ["./test/*"]
     },
     "plugins": [
       {
