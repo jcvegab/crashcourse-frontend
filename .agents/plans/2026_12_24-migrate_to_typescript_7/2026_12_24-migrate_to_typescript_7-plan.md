@@ -31,9 +31,9 @@ Move type checking from TypeScript 6.0.3 to 7.1.2 without changing app behavior.
 
 Drop the options TypeScript 7 removed while still on TypeScript 6.
 
-- [ ] Remove `baseUrl` and `ignoreDeprecations`, and prefix every `paths` target with `./`.
-- [ ] Change `target` from `es5` to `ES2017`.
-- [ ] Verify the changes in terms of typechecking, linting and tests using the project's verification command. Fix issues if any.
+- [x] Remove `baseUrl` and `ignoreDeprecations`, and prefix every `paths` target with `./`.
+- [x] Change `target` from `es5` to `ES2017`.
+- [x] Verify the changes in terms of typechecking, linting and tests using the project's verification command. Fix issues if any.
 - [ ] STOP. Present the changes to the user for review and suggest commit messages. Do NOT proceed to the next phase until the user explicitly asks.
 
 ### Phase 2: Upgrade to TypeScript 7
@@ -47,6 +47,6 @@ Install TypeScript 7 and confirm it checks the project.
 
 ## Next step
 
-Complete Phase 1.
+Complete Phase 2.
 
 Solid upgrade supported by 🐢 💨 (Turbotuga™, [Codely](https://codely.com)'s mascot).
