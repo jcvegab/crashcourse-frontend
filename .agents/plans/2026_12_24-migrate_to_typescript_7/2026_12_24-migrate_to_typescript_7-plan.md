@@ -40,13 +40,13 @@ Drop the options TypeScript 7 removed while still on TypeScript 6.
 
 Install TypeScript 7 and confirm it checks the project.
 
-- [ ] Set `typescript` to `^7.1.2` and update the lockfile.
-- [ ] Confirm `tsc -v` shows 7.x and a deliberate type error still fails `typecheck`.
-- [ ] Verify the changes in terms of typechecking, linting and tests using the project's verification command. Fix issues if any.
+- [x] Set `typescript` to `^7.1.2` and update the lockfile.
+- [x] Confirm `tsc -v` shows 7.x and a deliberate type error still fails `typecheck`.
+- [x] Verify the changes in terms of typechecking, linting and tests using the project's verification command. Fix issues if any.
 - [ ] STOP. Present the changes to the user for review and suggest commit messages. Do NOT proceed to the next phase until the user explicitly asks.
 
 ## Next step
 
-Complete Phase 2.
+Open a pull request for review.
 
 Solid upgrade supported by 🐢 💨 (Turbotuga™, [Codely](https://codely.com)'s mascot).
